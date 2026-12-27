@@ -19,11 +19,11 @@ NH선물 REST API Pioneer 1기에 합격하여 8주동안 국내,해외 파생�
 
 ### 프로젝트
 
-**[spx0dte-research](https://github.com/baseball2000212-coder/spx0dte-research)**
-S&P500 당일 만기 옵션 매수 전략 백테스트. 1분·초 단위 호가로 395건을 계산했고, 5초·10초 체결 지연과 수수료, 시세 이용료를 반영했습니다. [분석 보고서(PDF)](https://github.com/baseball2000212-coder/spx0dte-research/blob/main/docs/SPX0DTE_naked_call_backtest.pdf) - 실제 트레이딩에 적용할 계획입니다.
+**[kosdaq150-rebalance](https://github.com/baseball2000212-coder/kosdaq150-rebalance)**
+코스닥150 정기변경 편입 종목 매수 전략 백테스트. 발표 다음 날 시가에 매수해 만기일 종가에 매도합니다. 2015-12 ~ 2026-12 23회 평균 +6.89%(왕복 비용 0.23% 제외), 최악 −5.50%입니다.
 
-**[kis-data](https://github.com/baseball2000212-coder/kis-data)**
-한국투자증권 Open API로 K200 선물·옵션, 투자자 수급, 미국 지수·종목 데이터를 평일마다 자동 수집하며 이 데이터를 통해 매일 시장 카드뉴스를 올립니다.
+**[spx-0dte-rr25](https://github.com/baseball2000212-coder/spx-0dte-rr25)**
+S&P500 당일 만기 옵션 매수 전략 백테스트. 25델타 콜·풋의 내재변동성 차이가 평소 수준에서 크게 벗어나면 오전에 매수해 만기 정산까지 보유합니다. 1계약 기준 2022~2026년 965건 +$231,825, 2016~2021년 622건 −$15,999입니다(수수료 제외).
 
-**[us-option-chains](https://github.com/baseball2000212-coder/us-option-chains)**
-SPY, TSLA, AAPL, NVDA, IBIT 옵션 체인 전체를 하루 10번 수집합니다. 델타헤지 손익 분석용 데이터수집입니다.
+**[NH_pioneer_VolSkew](https://github.com/baseball2000212-coder/NH_pioneer_VolSkew)**
+NH선물 REST API Pioneer 1기 2인 팀 프로젝트. 8주 동안 국내·해외 파생상품 전략을 만들었습니다. 코스닥150 선물의 장 막판 모멘텀 전략을 설계해 백테스트하고, API로 모의계좌 주문까지 연결했습니다.
