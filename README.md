@@ -19,6 +19,9 @@ NH선물 REST API Pioneer 1기에 합격하여 8주동안 국내,해외 파생�
 
 ### 프로젝트
 
+**[kq150-ledger](https://github.com/baseball2000212-coder/kq150-ledger)** — 매일 자동 갱신
+NH_pioneer_VolSkew 에서 만든 코스닥150 선물 15:19 전략·14:30 전략의 실적 장부. 장 마감 뒤 서버가 그날 매매를 붙이고, 백테스트와 이어 붙인 누적 그래프, 과거 분포 대비 위치(σ), 주문 소요시간·슬리피지를 함께 보여 줍니다.
+
 **[NH_pioneer_VolSkew](https://github.com/baseball2000212-coder/NH_pioneer_VolSkew)**
 NH선물 REST API Pioneer 1기 2인 팀 프로젝트. 8주 동안 국내·해외 파생상품 전략을 만들었습니다. 코스닥150 선물의 장 막판 모멘텀 전략을 설계해 백테스트하고, API로 모의계좌 주문까지 연결했습니다.
 
