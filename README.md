@@ -3,8 +3,8 @@
 - 고려대학교 경영학과 20학번
 - 금융공학 학회 U.FE.A 42기 준회원(2026.07~)
 - 학회 세미나 교재: Neftci, *Principles of Financial Engineering* / Taleb, *Dynamic Hedging*
-- NH선물 REST API Pioneer 1기 (2026.10~) — REST API를 통해 파생상품 전략 설계·구현
-- 관심사: 변동성, 헤지 트레이딩, 매크로
+- NH선물 REST API Pioneer 1기 (2026.10~12) — REST API를 통해 파생상품 전략 설계·구현
+- 관심사: 트레이딩, 파생상품
 - 블로그 [Deep ITM](https://blogger71794.tistory.com)
 
 ### About Me
